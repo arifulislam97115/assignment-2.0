@@ -1,0 +1,269 @@
+.Heading{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-left: 480px;
+    margin-right: 480px;
+}
+.list{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.logo{
+    width: 135px;
+    height: 82px;
+}
+.cart{
+    width: 22px;
+    height: 15px;
+    
+}
+nav ul li{
+    list-style: none;
+    margin-right: 48px;
+    font-size: 16px;
+    color: #8987A1;
+}
+.home{
+    font-weight: bold;
+    color: #252432;
+}
+.cart1{
+    color: #000000;
+}
+.banner-title{
+    font-weight: bold;
+    font-size: 65px;
+    color: #000000;
+}
+.text-primary{
+    color: #E95A08;
+}
+.banner-paragraph{
+    font-size: 22px;
+    color: #0000007a;
+}
+.banner{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 480px;
+    margin-right: 480px;
+    margin-top: 20px;
+}
+.banner-content{
+    text-align: left;
+    padding-top: 150px;
+}
+.banner-img{
+    width: 570px;
+    height: 400px;
+    padding-top: 100px;
+}
+@media screen and (max-width: 576px) {
+    .banner{
+        flex-direction: column;
+    }
+}
+.product-title{
+    font-weight: bold;
+    font-size: 50px;
+    color: #000000;
+
+}
+.product-primary{
+    color: #E95A08;
+}
+.product-paragraph{
+    font-size: 22px;
+    color: #00000081;
+
+}
+.title2{
+    text-align: center;
+    margin-top: 150px;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding-left: 550px;
+    padding-right: 550px;
+
+}
+.product{
+    text-align: center;
+
+}
+.product-details{
+    margin-left: 150px;
+    margin-right: 150px;
+    display: grid;
+    grid-template-columns: 270px 270px 270px 270px;
+    column-gap: 20px;
+    row-gap: 30px;
+    justify-content: center;
+}
+.product-name{
+    font-weight: 400px;
+    font-size: 22px;
+    color: #111111;
+}
+.product-price{
+    font-weight: bold;
+    font-size: 22;
+    color: #111111;
+}
+.btn-primary{
+    font-size: 16px;
+    font-weight: 300;
+    color: #FFFFFF;
+    background-color: #E95A08;
+    width: 270px;
+    height: 50px;
+    border: none;
+}
+@media screen and (max-width: 576px) {
+    .product-details{
+        grid-template-columns: 270px 270px;
+    }
+}
+.flower-image{
+    width: 540px;
+    height: 597px;
+
+}
+.flower-title{
+    font-weight: bold;
+    font-size: 50px;
+    color: #000000;
+
+}
+.flower-list{
+    font-size: 22px;
+    color: #00000073;
+
+}
+.flower{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 490px;
+    margin-right: 490px;
+    margin-top: 200px;
+}
+.flower-discription{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 130px;
+}
+@media screen and (max-width: 576px) {
+    .flower{
+        flex-direction: column;
+    }
+}
+.Deals-title{
+    font-weight: bold;
+    font-size: 50px;
+    color: #000000;
+}
+.Deals-paragraph{
+    font-size: 22px;
+    color: #00000073;
+
+}
+.Deals{
+    text-align: center;
+    padding-top: 150px;
+    padding-bottom: 150px;
+    padding-left: 700px;
+    padding-right: 700px;
+
+}
+.Bunch{
+    text-align: center;
+    padding-top: 5px;
+   
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    width: 1120px;
+    height: 248px;
+    margin-top: 60px;
+    margin-left: 500px;
+    margin-bottom: 50px;
+
+}
+.footer1{
+    font-size: 22px;
+    color: #00000074;
+
+}
+.footer2{
+    font-size: 16px;
+    color: #00000074;
+    
+
+}
+.footer3{
+    font-size: 16px;
+    color: #00000074;
+    
+
+}
+.footer4{
+    
+
+}
+.dot{
+    list-style-type: none;
+}
+.footer a{
+    text-decoration: none;
+    color: #00000072;
+    
+}
+.Home{
+    margin-bottom: 32px;
+}
+.About-Us{
+    margin-bottom: 32px;
+}
+.Blog{
+    margin-bottom: 32px;
+}
+.FAQ{
+    margin-bottom: 32px;
+}
+.Contact-Us{
+    margin-bottom: 32px;
+}
+.Features{
+    margin-bottom: 32px;
+}
+.Pricing{
+    margin-bottom: 32px;
+}
+.Privacy-Policy{
+    margin-bottom: 32px;
+}
+.Terms-of-Service{
+    margin-bottom: 32px;
+}
+.Help-Center{
+    margin-bottom: 32px;
+}
+.linkedin{
+    margin-left: 10px;
+}
+.twitter{
+    margin-left: 10px;
+}
+.facebook{
+    margin-left: 10px;
+}
+.youtube{
+    margin-left: 10px;
+}
+@media screen and (max-width: 576px) {
+     .hide{
+        display: none;
+        }
+}

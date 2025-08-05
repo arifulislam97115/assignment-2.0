@@ -3,9 +3,302 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arif</title>
+    <title>Assignment 2</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <style>
+        .box{
+            width: 367px;
+            height: 201px;
+            border: none;
+        
+        }
+        .Latest{
+            display: grid;
+            justify-content: center;
+            grid-template-columns: 367px 753px;
+            column-gap: 25px;
+            row-gap: 28px;
+            
+            
+        }
+        .box1{
+            background-image: url(./assets/deal-bloom.png);
+            font-weight: bold;
+            font-size: 20px;
+            color: #FFFFFF;
+            text-align: center;
+            border-radius: 18px;
+            margin-top: 40px;
+            
+        }
+        .box2{
+            background-image: url(./assets/deal-ana.png);
+            font-weight: bold;
+            font-size: 20px;
+            color: #FFFFFF;
+            text-align: center;
+            border-radius: 18px;
+            
+        }
+        .box3{
+            background-image: url(./assets/deal-zabo.png);
+            width: 753px;
+            height: 423px;
+            font-weight: bold;
+            font-size: 40px;
+            color: #FFFFFF;
+            text-align: center;
+            border-radius: 20px;
+            
+        }
+        .shop{
+            font-weight: 520;
+            font-size: 16px;
+            color: #FFFFFF;
+            background: none;
+            border: none;
+
+        }
+        .shop3{
+            font-weight: 520;
+            font-size: 28px;
+            color: #FFFFFF;
+            background: none;
+            border: none;
+
+
+        }
+        .box-title1{
+            padding-top: 60px;
+        }
+        .box-title2{
+            padding-top: 60px;
+        }
+        .box-title3{
+            padding-top: 180px;
+        }
+        .shop-button a{
+            color: #FFFFFF;
+        }
+        @media screen and (max-width: 576px) {
+            .Latest{
+                flex-direction: column;
+             }
+        }
+        
+
+    </style>
+    <style>
+        .Bunch{
+            width: 1440px;
+            height: 533px;
+            margin-top: 400px;
+            margin-left: 340px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 50px;
+            color: #FFFFFF;
+            background-image: url(./assets/news-letter-bg.png);
+            justify-items: center;
+            gap: 0;
+            
+
+        }
+        .Write-email{
+            width: 644px;
+            height: 50px;
+            border: none;
+            font-size: 16px;
+            color: #00000070;
+            padding-left: 20px;
+
+        }
+        .Subscribe{
+            font-size: 16px;
+            font-weight: 300;
+            color: #FFFFFF;
+            background-color: #E95A08;
+            width: 186px;
+            height: 50px;
+            border: none;
+
+        }
+        .Subscribe-button a{
+            text-decoration: none;
+            color: #FFFFFF;
+            
+        }
+        @media screen and (max-width: 576px) {
+            .Bunch{
+                flex-direction: column;
+             }
+        }
+
+    </style>
+
+    
 </head>
 <body>
+    <header>
+        <nav>
+            <div class="Heading">
+                <img class="logo" src="./assets/logo.png" alt="">
+                <ul class="list">
+                    <li class="home hide">Home</li>
+                    <li class="hide">Shop</li>
+                    <li class="hide">About Us</li>
+                    <li class="cart1"><img class="cart" src="./cart.png" alt="">Cart ($56)</li>
+                </ul>
+            </div>
+        </nav>
+        <div class="banner">
+            <div class="banner-content">
+                <h1 class="banner-title">ALWAYS <span class="text-primary">FRESH FLOWERS</span></h1>
+                <p class="banner-paragraph">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh flowers that are perfect for any occasion. </p>
+            </div>
+            <div>
+                <img class="banner-img" src="./assets/hero-flower.png" alt="">
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <div class="title2">
+            <h3 class="product-title"><span class="product-primary">Our</span> Plants</h3>
+            <p class="product-paragraph">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+        </div>
+        <div class="product-details">
+                <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div>
+                <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                </div>
+                <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div> 
+                 <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                    
+                </div> 
+                <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div> 
+                 <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div>
+                 <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div>
+                 <div class="product">
+                    <img src="./assets/sample-flower-image.png" alt="">
+                    <p class="product-name">Lily Blossom</p>
+                    <p class="product-price">20 USD</p>
+                    <button class="btn-primary">ADD TO CART</button>
+                 </div>  
+        </div> 
+        <div class="flower">
+            <div class="flower-image">
+                <img src="./assets/flower-store.png" alt="">
+
+            </div>
+            <div class="flower-discription">
+                <h3 class="flower-title">Flower & Plants Lover</h3>
+                <ul class="flower-list">
+                    <li>Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                    <li>Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                    <li>Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="Deals">
+            <h3 class="Deals-title"><span class="text-primary">Latest</span> Deals</h3>
+            <p class="Deals-paragraph">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+        </div> 
+        <div class="Latest">
+            <div class="box">
+                <div class="box box1">
+                    <p class="box-title1">60% Off | Bloom Plant</p>
+                    <button class="shop shop-button"> <a href="">Shop Now</a></button>
+                </div>
+                <div class="box box2">
+                    <p class="box-title2">30% Off | Ana  Plant</p>
+                    <button class="shop shop-button"> <a href="">Shop Now</a></button>
+                </div>
+
+            </div>
+            <div class="box">
+                <div class="box box3">
+                    <p class="box-title3">25% Off | Zabo Plant</p>
+                    <button class="shop3 shop-button"> <a href="">Shop Now</a></button>
+                </div>
+
+            </div>
+        </div>  
+
+    </main>
+    <footer>
+        <div>
+            <div class="Bunch">
+                <h1>Join the colorful Bunch</h1>
+                <input class="Write-email" type="email" placeholder="Write email">
+                <button class="Subscribe Subscribe-button"><a href="">Subscribe</a></button>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer1">
+                <img src="./assets/logo.png" alt="">
+                <p>Indulge your senses with the beauty and fragrance of our fresh flower shop. </p>
+            </div>
+            <div class="footer2">
+                <ul class="dot">
+                    <li class="Home"><a href="">Home</a></li>
+                    <li class="About-Us"><a href="">About Us</a></li>
+                    <li class="Blog"><a href="">Blog</a></li>
+                    <li class="FAQ"><a href="">FAQ</a></li>
+                    <li class="Contact-Us"><a href="">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer3">
+                <ul class="dot">
+                    <li class="Features"><a href="">Features</a></li>
+                    <li class="Pricing"><a href="">Pricing</a></li>
+                    <li class="Privacy-Policy"><a href="">Privacy Policy</a></li>
+                    <li class="Terms-of-Service"><a href="">Terms of Service</a></li>
+                    <li class="Help-Center"><a href="">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer4">
+                <img class="linkedin" src="./assets/icon-linkedin.png" alt="">
+                <img class="twitter" src="./assets/icon-twitter.png" alt="">
+                <img class="facebook" src="./assets/icon-facebook.png" alt="">
+                <img class="youtube" src="./assets/icon-youtube.png" alt="">
+            </div>
+        </div>
+
+    </footer>
     
 </body>
 </html>
